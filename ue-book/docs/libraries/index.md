@@ -1034,6 +1034,11 @@ A collection of procedural drawing material samples for Unreal Engine (UE5). Use
   - 💬 项目将 Box3D 封装为结构清晰的 UE5 插件，包含运行时与编辑器模块，对想探索确定性物理或替代 Chaos 的开发者有参考价值，目前仍处于早期开发，功能有待扩展。
   🔗 [Steam Link](https://store.steampowered.com/app/2470010/DEFECT/) · [Steam Link](https://store.steampowered.com/search/?publisher=Mental%20Drink)
 
+- [DreamHydroLab](https://github.com/kisspread/DreamHydroLab)  Unreal Engine 5.8 water plugin with runtime modules for water simulation and interactive examples
+  - Unreal Engine 水体研究插件，包含水体数值求解、交互式渲染和程序化音频，为 DreamHydro 提供多种水体场景演示。支持湖泊、急流、瀑布、海滩、卷浪等场景，并集成程序化声音与编辑器自动化。
+  - 💬 项目覆盖多种水体场景和交互模拟，包含程序化音频和编辑器自动化，适合对 UE 水体渲染与交互感兴趣的开发者。但 Star 数为 0，缺少社区验证，且仅验证 Win64 平台，适用性有限。
+  🔗 [WateryJS](https://github.com/maxliebscher/WateryJS/tree/3218d93)
+
 
 
 ## Engine
