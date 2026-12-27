@@ -1039,6 +1039,12 @@ A collection of procedural drawing material samples for Unreal Engine (UE5). Use
   - 💬 项目覆盖多种水体场景和交互模拟，包含程序化音频和编辑器自动化，适合对 UE 水体渲染与交互感兴趣的开发者。但 Star 数为 0，缺少社区验证，且仅验证 Win64 平台，适用性有限。
   🔗 [WateryJS](https://github.com/maxliebscher/WateryJS/tree/3218d93)
 
+- [DreamComputeShader](https://github.com/kisspread/DreamComputeShader)  Unreal Engine GPU compute pipeline DSL and runtime
+  ![DreamComputeShader screenshot](https://raw.githubusercontent.com/kisspread/DreamComputeShader/main/Images/Waterworks.png)
+  ![DreamComputeShader screenshot](https://raw.githubusercontent.com/kisspread/DreamComputeShader/main/Images/Inspector.png)
+  - 💬 一个面向 Unreal Engine 的 GPU 计算管线 DSL 和运行时，通过 .dcs 文件定义有状态 GPU 程序，支持独立时钟、脏范围更新和向 UE 场景输出实例、三角形、纹理或事件。适合需要在 UE 中实现大规模 GPU 模拟或自定义计算管线的开发者，但项目较新，生态和文档仍需完善。
+  🔗 [dream-mcp](https://github.com/TypeDreamMoon/dream-mcp) · [Compushady](https://github.com/rdeioris/CompushadyUnreal/tree/c3ef8337c8bbaa9da538d37b405966dee71c98de) · [DreamShader's Custom Pass](https://github.com/TypeDreamMoon/DreamShader/blob/main/Docs/language-v2/passes.md)
+
 
 
 ## Engine
